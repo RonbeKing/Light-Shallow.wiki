@@ -3,3 +3,5 @@ Welcome to the Light-Shallow wiki!
 
 
 Welcome to the Light-Shallow wiki!
+
+![](http://video.daishuclass.cn/3uk76.jpg)
