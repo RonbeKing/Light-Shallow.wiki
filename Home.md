@@ -1,5 +1,5 @@
 Welcome to the Light-Shallow wiki!
-![image](http://video.imclass.cn/432109.png)
+![image](http://video.daishuclass.cn/timg.jpeg)
 
 
 Welcome to the Light-Shallow wiki!
